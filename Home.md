@@ -14,3 +14,8 @@ These messages should be sent at between 10hz and 50hz (the faster the better). 
 * id : 0 (ignored)
 * orientation : 0 to 7 (0=forward, each increment is 45degrees more in clockwise direction), 24 (upwards) or 25 (downwards). search for MAV_SENSOR_ORIENTATION on the mavlink/common page.
 * covariance : 0 (ignored)
+
+# Reference 
+*[Copter Object Avoidance](http://ardupilot.org/dev/docs/code-overview-object-avoidance.html#copter-object-avoidance)
+*[Adding a new MAVLink Message](http://ardupilot.org/dev/docs/code-overview-adding-a-new-mavlink-message.html#adding-a-new-mavlink-message)
+*[MAVLink cmd DISTANCE_SENSOR](http://mavlink.org/messages/common#DISTANCE_SENSOR)
